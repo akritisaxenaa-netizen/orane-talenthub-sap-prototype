@@ -1,0 +1,6 @@
+{
+  "name": "Orane TalentHub — Recruiting & Onboarding",
+  "description": "SAP SuccessFactors-inspired Recruiting and Onboarding prototype for Orane Consulting campus and lateral hiring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
